@@ -1,0 +1,12 @@
+[project]
+name = "python-template"
+version = "0.1.0"
+description = ""
+authors = ["Your Name <you@example.com>"]
+requires-python = ">=3.11"
+dependencies = [
+    "python-telegram-bot>=20.0",
+    "flask>=2.0.0",
+    "yt-dlp>=2023.10.0",
+    "telegram>=0.0.1",
+]
